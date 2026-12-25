@@ -1,9 +1,0 @@
-{
-  "schemaVersion": 1,
-  "id": "autoholder",
-  "version": "1.0.0",
-  "name": "Auto Holder",
-  "environment": "client",
-  "entrypoints": { "client": ["autoholder.AutoHolder"] },
-  "depends": { "minecraft": "26.3", "fabricloader": ">=0.19.5", "java": ">=25", "fabric-api": "*" }
-}
